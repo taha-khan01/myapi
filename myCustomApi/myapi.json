@@ -1,0 +1,48 @@
+[
+    {
+    
+        "id":1,
+        "name":"Ali Khan",
+        "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaegY3Yc6dcN1GnfxeLd90hD486qDY9Wq0sA&s",
+        "age":"17",
+        "passion":"Web Developer"
+            
+    },
+    {
+    
+        "id":2,
+        "name":"Sadeem Sheikh",
+        "image":"https://media.gettyimages.com/id/598221526/photo/portrait-of-laughing-young-man-looking-at-camera-in-park.jpg?s=612x612&w=gi&k=20&c=3uuehFh7BsacRoeyA9VWLzRAHoRUEK6iWOsqIxY1ZaY=",
+        "age":"16",
+        "passion":"Web Developer"
+            
+    },
+    {
+    
+        "id":3,
+        "name":"Taha Khan",
+        "image":"https://images.medicinenet.com/images/article/main_image/how-do-i-deal-with-my-14-year-old-son.jpg?output-quality=75",
+        "age":"16",
+        "passion":"Web Developer"
+            
+    },
+    {
+    
+        "id":4,
+        "name":"Abdul Ghani",
+        "image":"https://media.istockphoto.com/id/1158015118/photo/portrait-of-a-teenager.jpg?s=612x612&w=0&k=20&c=e_rhW400KVtuJNSjiKlHCuJ9H4zwMjClH1cDKTPgWx8=",
+        "age":"16",
+        "passion":"Web Developer"
+            
+    },
+    {
+    
+        "id":5,
+        "name":"Mustufa Khan",
+        "image":"https://media.gettyimages.com/id/1465474371/photo/teenage-school-student-with-backback.jpg?s=612x612&w=gi&k=20&c=a5bujp3-emdlPnESVhKoB_KQ1h1VxiAEawndREUZZ_4=",
+        "age":"18",
+        "passion":"Web Developer"
+            
+    }
+]
+
